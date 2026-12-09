@@ -88,7 +88,7 @@ com0com-ipc = { path = "crates/com0com-ipc" }
 com0com-capi = { path = "crates/com0com-capi" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sha2 = "0.10"
+sha2 = "0.11"
 base64 = "0.23"
 libc = "0.2"
 # crates.io 的 windows-sys 仍停在 0.61.2；GitHub tag 74 对应 0.100.0。
@@ -97,7 +97,7 @@ wdk = "0.5"
 wdk-sys = "0.5"
 wdk-alloc = "0.4"
 wdk-panic = "0.4"
-wdk-build = "0.5"
+wdk-build = "0.6"
 
 # wdk* 条目只服务于两个被排除的驱动 workspace（它们无法继承本表，只能
 # 重复声明，再由 tools/check-deps.ps1 校验一致）。根 workspace 自身没有
