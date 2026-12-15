@@ -25,7 +25,7 @@ license = "MIT OR Apache-2.0"
 com0com-common = { path = "../com0com-common" }
 wdk-sys = "0.5"
 wdk-alloc = "0.4"
-wdk-panic = "0.4"
+wdk-panic = "0.5"
 wdk-build = "0.6"
 
 [dependencies]
